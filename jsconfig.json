@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".", // This is necessary for "paths" to work
+    "paths": {
+      "@/*": ["./src/*"] // This maps "@/" imports to the "src" folder
+    },
+    // ... other compiler options
+  }
+  // ... other configurations
+}
