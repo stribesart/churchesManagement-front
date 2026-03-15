@@ -1,9 +1,18 @@
 import { Button } from "@/components/ui/button"
 
+import { Route } from "lucide-react"
+
+export function meta() {
+  return [
+    { title: "New React Router App" },
+    { name: "description", content: "Welcome to React Router!" },
+  ]
+}
+
 export default function Home() {
   return (
-    <div>
-      <Button>Click me</Button>
+    <div className="flex min-h-svh flex-col items-center justify-center">
+      <Button> <Route /> Click me</Button>
     </div>
   )
 }
